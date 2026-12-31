@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+  <!-- ตั้งค่า: ภาษาไทย จอมือถือ และชื่อแท็บ -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>แนะนำตัว - Piyamas Yauyuan</title>
+
+  <style>
+    /* หน้าเว็บ */
+    body {
+      max-width: 44rem;
+      margin: 0 auto;
+      padding: 1.5rem;
+      font-family: "Sarabun", "Leelawadee UI", sans-serif;
+      line-height: 1.8;
+      color: #222;
+      background: #fff;
+    }
+
+    /* ส่วนหัว เมนู และส่วนท้าย */
+    header,
+    nav,
+    footer {
+      text-align: center;
+    }
+
+    nav {
+      border-block: 1px solid #bbb;
+      padding: .5rem;
+    }
+
+    nav a {
+      margin: 0 .5rem;
+    }
+
+    footer {
+      margin-top: 2rem;
+      border-top: 1px solid #bbb;
+    }
+
+    /* รูปและหัวข้อ */
+    figure {
+      margin: 0;
+    }
+
+    img {
+      max-width: 180px;
+      height: auto;
+    }
+
+    h2 {
+      margin-top: 2rem;
+      border-bottom: 1px solid #bbb;
+    }
+
+    /* ตาราง */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    th,
+    td {
+      border: 1px solid #bbb;
+      padding: .4rem;
+      text-align: center;
+    }
+    /* รูปมุมโค้ง */
+figure img {
+  border-radius: 24px;
+  box-shadow: 0 6px 18px rgba(0,0,0,.18);
+}
+
+/* ฟอร์มอยู่กลาง */
+#contact form {
+  max-width: 420px;
+  margin: 0 auto;
+  padding: 1.5rem;
+  border: 1px solid #ddd;
+  border-radius: 16px;
+  background: #fff;
+}
+#contact label {
+  display: block;
+  margin-bottom: .3rem;
+}
+#contact input,
+#contact textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: .6rem;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  font: inherit;
+}
+#contact textarea {
+  min-height: 110px;
+}
+#contact button {
+  display: block;
+  margin: 0 auto;
+  padding: .6rem 2.5rem;
+  border: 0;
+  border-radius: 20px;
+  background: #0077e6;
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+}
+  </style>
+</head>
+
+<body>
+  <!-- ส่วนหัว: ชื่อและรูป (alt คือข้อความแทนรูป) -->
+  <header>
+    <h1>Piyamas Yauyuan</h1>
+    <figure>
+      <img src="https://i.postimg.cc/Gp3YLWyz/ACEABFA7-AD09-4958-A22C-07876F921600.jpg" alt="รูปถ่ายของ Piyamas">
+      <figcaption>สวัสดีค่ะ ยินดีที่ได้รู้จักนะคะ</figcaption>
+    </figure>
+  </header>
+
+  <!-- เมนู: กดแล้วเลื่อนไปยัง id ที่ตรงกัน -->
+  <nav aria-label="เมนูหลัก">
+    <a href="#about">ประวัติ</a>
+    <a href="#day">สิ่งที่ชอบทำ</a>
+    <a href="#study">การเรียน</a>
+    <a href="#contact">ติดต่อ</a>
+  </nav>
+
+  <main>
+    <!-- ประวัติ: strong เน้นความสำคัญ em เน้นน้ำเสียง -->
+    <section id="about">
+      <h2>ประวัติของฉัน</h2>
+      <p>
+        ฉันชื่อ<strong>นางสาว ปิยมาศ ยั่วยวน </strong>เป็นนักศึกษา<strong>วิศวกรรมซอฟต์แวร์</strong>
+        มหาวิทยาลัยเทคโนโลยีราชมงคลล้านนา
+        วิทยาเขต<em>ดอยสะเก็ด</em>
+      </p>
+    </section>
+
+    <!-- กิจวัตร: ol คือรายการมีเลขลำดับ -->
+    <section id="day">
+      <h2>หนึ่งวันของฉัน</h2>
+      <p>กิจวัตรคร่าวๆ ในวันเรียน</p>
+      <ol>
+        <li>ตื่นนอนแล้วเตรียมตัว</li>
+        <li>เข้าเรียน</li>
+        <li>ทบทวนและลองเขียนโค้ด</li>
+        <li>พักผ่อน</li>
+      </ol>
+    </section>
+
+      <article>
+        <h3>ความบันเทิง</h3>
+        <p>ฟังเพลงและดูซีรีส์</p>
+        <p>เล่นเกม</p>
+      </article>
+
+      <article>
+        <h3>อาหารการกิน</h3>
+        <ul>
+          <li>อาหารทะเล</li>
+          <li>อาหารหวานต่างๆ</li>
+        </ul>
+      </article>
+
+      <!-- กล่องกดเปิดปิด -->
+      <details>
+        <summary> (กดดู)</summary>
+        <p>เราเป็นคนขี้อายมาก อยากรู้จักทุกคนเลยนะ แต่ เราเข้าหาไม่เป็นอะ</p>
+      </details>
+    </section>
+
+    <!-- ตาราง: rowspan รวมแถว colspan รวมคอลัมน์ -->
+    <section id="study">
+      <h2>การเรียนและเป้าหมาย</h2>
+      <p>เป้าหมายคือ จบไปมีงานทำตรงสาย เข้าใจภาษาคอมและภาษาต่างๆ มากขึ้น</p>
+      <table>
+        <caption>ทักษะที่กำลังฝึก</caption>
+        <tr>
+          <th rowspan="2">ด้าน</th>
+          <th colspan="2">รายละเอียด</th>
+        </tr>
+        <tr>
+          <th>ภาษา</th>
+          <th>สถานะ</th>
+        </tr>
+        <tr>
+          <th rowspan="2">เว็บ</th>
+          <td>HTML</td>
+          <td>กำลังเรียน</td>
+        </tr>
+        <tr>
+          <td>ภาษาจีน</td>
+          <td>กำลังเรียน</td>
+        </tr>
+      </table>
+    </section>
+
+    <!-- เนื้อหาเสริม -->
+    <aside>
+      <h2>คติประจำใจ</h2>
+      <p>ทำวันละนิด ดีกว่าไม่ได้ทำ</p>
+    </aside>
+
+    <!-- ฟอร์ม: label for ผูกกับ id, required บังคับกรอก -->
+    <section id="contact">
+      <h2>ติดต่อฉัน</h2>
+      <form method="get">
+        <p>
+          <label for="name">ชื่อ</label>
+          <input type="text" id="name" name="name" required>
+        </p>
+        <p>
+          <label for="email">อีเมล</label>
+          <input type="email" id="email" name="email" required>
+        </p>
+        <p>
+          <label for="message">ข้อความ</label>
+          <textarea id="message" name="message" required></textarea>
+        </p>
+        <button type="submit">ส่ง</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- ส่วนท้าย: target="_blank" เปิดแท็บใหม่ (เปลี่ยนเป็นลิงก์ของตัวเอง) -->
+  <footer>
+    <address>
+      <a href="https://instagram.com/_piyam.as" rel="noopener">Instagram</a> |
+      <a href="https://www.facebook.com/share/1CwtWLWZnX/?mibextid=wwXIfr" target="_blank" rel="noopener">Facebook</a> |
+      <a href="https://github.com/piyamasyauyuan2550-netizen" target="_blank" rel="noopener">GitHub</a>
+    </address>
+    <p>&copy; 2026 Piyamas Yauyuan</p>
+  </footer>
+</body>
+
+</html>
